@@ -18,7 +18,7 @@ If you are looking for the **original Walnut repository**, please visit:
 This repository provides:
 - A CMake-based build system.
 - Updated submodules (`GLFW`, `glm`, and TheCherno’s fork of `imgui`).
-- Fixes to make Walnut compile and run on Linux (tested on Ubuntu XX.XX with Vulkan 1.x).
+- Fixes to make Walnut compile and run on Linux (tested on Ubuntu 22.04 with Vulkan 1.3).
 
 ---
 
