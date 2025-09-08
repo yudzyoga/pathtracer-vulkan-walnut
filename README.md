@@ -25,9 +25,6 @@ This repository provides:
 ## Build & Run
 
 ```bash
-git clone --recursive <your-repo-url>
-cd <your-repo>
-
 mkdir build
 cd build
 
