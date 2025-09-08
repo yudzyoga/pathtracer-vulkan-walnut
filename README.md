@@ -13,6 +13,33 @@ If you are looking for the **original Walnut repository**, please visit:
 
 ---
 
+## About This Template
+
+This repository provides:
+- A CMake-based build system.
+- Updated submodules (`GLFW`, `glm`, and TheCherno’s fork of `imgui`).
+- Fixes to make Walnut compile and run on Linux (tested on Ubuntu XX.XX with Vulkan 1.x).
+
+---
+
+## Build & Run
+
+```bash
+git clone --recursive <your-repo-url>
+cd <your-repo>
+
+mkdir build
+cd build
+
+cmake ..
+make
+
+# Run the example application
+./VulkanApp
+```
+---
+# Walnut
+
 Walnut is a simple application framework built with Dear ImGui and designed to be used with Vulkan - basically this means you can seemlessly blend real-time Vulkan rendering with a great UI library to build desktop applications. The plan is to expand Walnut to include common utilities to make immediate-mode desktop apps and simple Vulkan applications.
 
 Currently supports Windows - with macOS and Linux support planned. Setup scripts support Visual Studio 2022 by default.
