@@ -1,4 +1,17 @@
-# Walnut
+# Walnut (CMake + Linux Template)
+
+> ⚠️ This is a modified version of [TheCherno/Walnut](https://github.com/TheCherno/Walnut).  
+> The original project was created and is maintained by **The Cherno**.  
+> 
+> This template adapts original Walnut template to:
+> - Use **CMake** for building (instead of Premake).
+> - Provide a **Linux-friendly setup** with Vulkan, GLFW, glm, and ImGui submodules.
+> - Serve as a **starter template** for people who want to use Walnut outside of Windows.
+
+If you are looking for the **original Walnut repository**, please visit:  
+👉 [https://github.com/TheCherno/Walnut](https://github.com/TheCherno/Walnut)
+
+---
 
 Walnut is a simple application framework built with Dear ImGui and designed to be used with Vulkan - basically this means you can seemlessly blend real-time Vulkan rendering with a great UI library to build desktop applications. The plan is to expand Walnut to include common utilities to make immediate-mode desktop apps and simple Vulkan applications.
 
